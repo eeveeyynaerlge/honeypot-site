@@ -41,7 +41,7 @@ function RouteComponent() {
       </DocsP>
       <DocsChecklist>
         <DocsChecklistItem>Use a mundane name like <DocsInlineCode>#log-archive</DocsInlineCode> or <DocsInlineCode>#curiosity</DocsInlineCode>. Nothing easily blacklistable.</DocsChecklistItem>
-        <DocsChecklistItem>Do not use a name that could be confused with a regular channel (you don't want to ban your mods cuz they have to hop on at like midnight with <DocsInlineCode>#general-2</DocsInlineCode>DocsInlineCode></DocsChecklistItem>
+        <DocsChecklistItem>Do not use a name that could be confused with a regular channel (you don't want to ban your mods cuz they have to hop on at like midnight with <DocsInlineCode>#general-2</DocsInlineCode></DocsChecklistItem>
         <DocsChecklistItem>Enable the "Random Channel Name" (don't msg here style list) or "Chaos" (random letters) experiment to change it every day.</DocsChecklistItem>
       </DocsChecklist>
 
